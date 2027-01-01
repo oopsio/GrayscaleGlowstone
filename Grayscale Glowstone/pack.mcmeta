@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "pack_format": 18,
+    "supported_formats": [
+      18,
+      64
+    ],
+    "min_format": 18,
+    "max_format": 9999,
+    "description": "\u00a77Dark grayscale glowstone\n\u00a77by \u00a7f\u00a7lKessudMC \u00a78| \u00a761.8.8-26.4.1+"
+  }
+}
