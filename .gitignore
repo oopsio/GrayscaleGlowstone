@@ -1,0 +1,12 @@
+# Resource pack build archives
+*.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# OS metadata/cache
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grayscale Glowstone Wiki - Installation Guide</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      line-height: 1.6;
+      max-width: 780px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      color: #e6e6e6;
+      background-color: #18181b;
+    }
+    h1, h2, h3 {
+      color: #ffffff;
+      border-bottom: 1px solid #333;
+      padding-bottom: 0.3rem;
+    }
+    h3 {
+      border-bottom: none;
+      margin-top: 1.5rem;
+    }
+    a {
+      color: #fbbf24;
+    }
+    code {
+      background-color: #27272a;
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      font-family: Consolas, Menlo, Monaco, monospace;
+      font-size: 0.92em;
+      color: #f4f4f5;
+    }
+    pre {
+      background-color: #27272a;
+      padding: 0.85rem 1rem;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+    pre code {
+      padding: 0;
+      background: none;
+    }
+    .note {
+      background-color: #222226;
+      border-left: 4px solid #fbbf24;
+      padding: 0.75rem 1rem;
+      margin: 1rem 0;
+      border-radius: 0 4px 4px 0;
+    }
+    nav ul {
+      padding-left: 1.25rem;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #333;
+      margin: 2rem 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Grayscale Glowstone Wiki</h1>
+  <p>
+    <strong>Grayscale Glowstone</strong> by <strong>KessudMC</strong> replaces the vanilla glowstone texture with a darker monochrome version.
+    Supported on Minecraft Java Edition <strong>1.8.8 to 26.4.1 (and beyond)</strong>.
+  </p>
+
+  <nav>
+    <h2>Contents</h2>
+    <ul>
+      <li><a href="#before-you-start">Before You Start</a></li>
+      <li><a href="#windows">Install on Windows</a></li>
+      <li><a href="#macos">Install on macOS</a></li>
+      <li><a href="#linux">Install on Linux</a></li>
+      <li><a href="#activate">Enable the Pack in Minecraft</a></li>
+      <li><a href="#build">Build from Source (Optional)</a></li>
+    </ul>
+  </nav>
+
+  <h2 id="before-you-start">Before You Start</h2>
+  <div class="note">
+    <strong>Do not extract the <code>.zip</code> file.</strong> Minecraft reads resource packs directly from the compressed <code>.zip</code> archive.
+  </div>
+  <p>
+    The fastest way on any OS is inside Minecraft itself: open <strong>Options &rarr; Resource Packs &rarr; Open Pack Folder</strong>, then drop the <code>.zip</code> file straight into that folder. If you prefer finding the folder manually, follow your OS guide below.
+  </p>
+
+  <h2 id="windows">Install on Windows</h2>
+  <ol>
+    <li>Download or build the resource pack <code>.zip</code> file (<code>§7§lGrayscale §6§lGlowstone.zip</code>).</li>
+    <li>Press <code>Win + R</code> to open the Run dialog.</li>
+    <li>Type the path below and press <code>Enter</code>:
+      <pre><code>%appdata%\.minecraft\resourcepacks</code></pre>
+    </li>
+    <li>Move or copy the <code>.zip</code> file into the <code>resourcepacks</code> folder.</li>
+    <li>Follow the <a href="#activate">Enable the Pack in Minecraft</a> steps below.</li>
+  </ol>
+
+  <h2 id="macos">Install on macOS</h2>
+  <ol>
+    <li>Download or build the resource pack <code>.zip</code> file (<code>§7§lGrayscale §6§lGlowstone.zip</code>).</li>
+    <li>Open <strong>Finder</strong> and press <code>Cmd + Shift + G</code> (Go to Folder).</li>
+    <li>Paste the path below and press <code>Return</code>:
+      <pre><code>~/Library/Application Support/minecraft/resourcepacks</code></pre>
+    </li>
+    <li>Move or copy the <code>.zip</code> file into the <code>resourcepacks</code> folder.</li>
+    <li>Follow the <a href="#activate">Enable the Pack in Minecraft</a> steps below.</li>
+  </ol>
+
+  <h2 id="linux">Install on Linux</h2>
+  <ol>
+    <li>Download or build the resource pack <code>.zip</code> file (<code>§7§lGrayscale §6§lGlowstone.zip</code>).</li>
+    <li>Open your file manager (show hidden files with <code>Ctrl + H</code>) or a terminal, and go to:
+      <pre><code>~/.minecraft/resourcepacks</code></pre>
+    </li>
+    <li>Copy the <code>.zip</code> file into that folder (for example: <code>cp "§7§lGrayscale §6§lGlowstone.zip" ~/.minecraft/resourcepacks/</code>).</li>
+    <li>Follow the <a href="#activate">Enable the Pack in Minecraft</a> steps below.</li>
+  </ol>
+  <p>
+    <em>Note:</em> If you use a third-party launcher (like Prism Launcher) or a Flatpak build, open the pack folder from inside the launcher or in-game via <strong>Options &rarr; Resource Packs &rarr; Open Pack Folder</strong>.
+  </p>
+
+  <h2 id="activate">Enable the Pack in Minecraft</h2>
+  <ol>
+    <li>Launch Minecraft Java Edition (any version from <strong>1.8.8</strong> to <strong>26.4.1+</strong>).</li>
+    <li>Go to <strong>Options &rarr; Resource Packs</strong>.</li>
+    <li>Find <strong>Grayscale Glowstone</strong> under <em>Available</em> and click the arrow to move it to <em>Selected</em>.</li>
+    <li>If you are playing on <strong>1.8.8 &ndash; 1.20.1</strong> and see a warning saying the pack was made for a newer version, click <strong>Yes</strong> to load it anyway.</li>
+    <li>Click <strong>Done</strong>. You can press <code>F3 + T</code> in-game anytime to reload textures.</li>
+  </ol>
+
+  <h2 id="build">Build from Source (Optional)</h2>
+  <p>If you cloned the repository without the prebuilt <code>.zip</code>, generate it with Python (requires Pillow):</p>
+  <pre><code>python build_pack.py</code></pre>
+
+  <hr>
+  <p><small>Grayscale Glowstone &mdash; Created by KessudMC</small></p>
+</body>
+</html>
